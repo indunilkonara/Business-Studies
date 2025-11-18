@@ -1,0 +1,146 @@
+/*----------------------------------------------
+  color, font and variables setup
+-------------------------------------------*/
+
+:root{
+  --c-primary: #975af9;
+  --c-secondry: #46a7f8;
+  --c-background: #e6e6e6;
+  --c-black: black;
+  --font-base:"poppins", sans-serif;
+}
+
+body {
+  font-family: var(--font-base);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.h1 .h2 .h3 .h4 .h5 .h6 {
+  font-weight: 600;
+}
+
+a{
+  text-decoration: none;
+  color:var(--c-primary)
+}
+
+a:hover {
+  color: var(--c-secondry)
+}
+
+.section-padding{
+  padding-top: 120px;
+  padding-bottom: 120px;
+}
+
+img{
+  max-width: 100%;
+  height: auto;
+}
+/*----------------------------------------------
+Button css setup
+-------------------------------------------*/
+
+.btn {
+  font-weight: 600 !important;
+}
+
+.btn-primary {
+  background-color: var(--c-primary) !important;
+}
+
+.btn-primary:hover {
+  background-color:#532e8e !important;
+}
+
+/*----------------------------------------------
+Navbar css setup
+-------------------------------------------*/
+.navbar{
+  font-family: var(--font-base);
+  font-size: 16px;
+  font-weight: 500;
+}
+
+.navbar-dark {
+  background-color: var(--c-black);
+}
+/*----------------------------------------------
+Hero css setup
+-------------------------------------------*/
+#Hero {
+  background: url(../img/ef.png);
+  background-position: top ;
+  background-size: 100%;
+  margin-top:-15px;
+  background-repeat: no-repeat;
+}
+
+.herotext {
+  font-size: 100px;
+  font-weight: 650;
+}
+/*----------------------------------------------
+About Us css setup
+-------------------------------------------*/
+.brand-title {
+  font-size: 65px;
+  font-weight: 750;
+  font-family: var(--font-base);
+}
+
+.brand-p {
+  font-size: 20px;
+  font-weight: 400;
+  font-family: var(--font-base);
+}
+
+/*----------------------------------------------
+footer css setup
+-------------------------------------------*/
+footer {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-around;
+      background-color: #222;
+      color: white;
+      padding: 20px;
+    }
+    .footer-column {
+      flex: 1 1 200px;
+      margin: 10px;
+    }
+    .footer-column h3 {
+      border-bottom: 2px solid var(--c-primary);
+      padding-bottom: 5px;
+    }
+    .footer-column ul {
+      list-style: none;
+      padding: 0;
+    }
+    .footer-column ul li {
+      margin: 5px 0;
+    }
+    .footer-column ul li a {
+      color: var(--c-secondry);
+      text-decoration: none;
+    }
+    .footer-column ul li a:hover {
+      text-decoration: underline;
+    }
+
+/*responsive ---------------*/
+
+@media screen and (max-width: 600px) {
+  .herotext {
+  font-size: 65px;
+  font-weight: 700;
+  background-repeat: no-repeat;
+  }
+  #Hero {
+    background-size: 250%;
+    background-position: right;
+    margin-top:-50px;
+  }
+}
